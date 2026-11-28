@@ -1,0 +1,28 @@
+{
+  "name": "local-healthcare-connect-backend",
+  "version": "1.0.0",
+  "description": "Local Healthcare Connect Platform - REST API (Express + MongoDB)",
+  "main": "servermvc.js",
+  "scripts": {
+    "start": "node servermvc.js",
+    "dev": "nodemon servermvc.js",
+    "seed": "node seed/seed.js"
+  },
+  "keywords": ["healthcare", "doctors", "clinics", "mern"],
+  "author": "Kushad Pathania",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^1.41.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^4.22.1",
+    "express-fileupload": "^1.5.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^8.23.0",
+    "nodemailer": "^8.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
