@@ -24,15 +24,15 @@ import type { City, Doctor } from "../lib/types";
 const developers = [
   {
     name: "Prabhsimran Singh",
-    image: "/public/prabhsimran.jpg",
+    image: "/prabhsimran.jpg",
   },
   {
     name: "Kushad Pathania",
-    image: "/public/kushad.jpg",
+    image: "/kushad.jpg",
   },
   {
     name: "Shreya Sarin",
-    image: "/public/shreya.jpg",
+    image: "/shreya.jpg",
   },
 ];
 
