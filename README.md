@@ -144,3 +144,4 @@ See [`docs/ER_to_Schema_Mapping.md`](docs/ER_to_Schema_Mapping.md) for the detai
 - **REVIEW** is a weak entity. It is identified by the patient who wrote it and has a unique index on (patient, doctor). It is deleted together with its owner.
 
 [`docs/relational_schema.sql`](docs/relational_schema.sql) gives the same design as MySQL tables for comparison.
+# LocalHealthcareConnect
