@@ -1,4 +1,3 @@
-
 import { useEffect, useState } from "react";
 import type { FormEvent } from "react";
 import { Link, useNavigate } from "react-router-dom";
@@ -24,14 +23,17 @@ import type { City, Doctor } from "../lib/types";
 const developers = [
   {
     name: "Prabhsimran Singh",
+    role: "Founder & Lead Developer",
     image: "/prabhsimran.jpg",
   },
   {
     name: "Kushad Pathania",
+    role: "Database Architect",
     image: "/kushad.jpg",
   },
   {
     name: "Shreya Sarin",
+    role: "Schema Design & Query Specialist",
     image: "/shreya.jpg",
   },
 ];
@@ -243,8 +245,8 @@ export default function Landing() {
                 </h3>
 
                 {/* Role */}
-                <p className="mt-1 text-sm font-medium text-brand">
-                  Developer
+                <p className="mt-1 min-h-[2.5rem] text-sm font-medium text-brand">
+                  {developer.role}
                 </p>
 
                 <div className="mx-auto mt-4 h-1 w-10 rounded-full bg-brand/30 transition-all duration-300 group-hover:w-16 group-hover:bg-brand" />
